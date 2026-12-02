@@ -1,0 +1,35 @@
+root@iZ7xva3ki6uz7x412fcdqpZ:/var/www/Person_Website#  git pull
+remote: Enumerating objects: 59, done.
+remote: Counting objects: 100% (59/59), done.
+remote: Compressing objects: 100% (7/7), done.
+remote: Total 31 (delta 16), reused 31 (delta 16), pack-reused 0 (from 0)
+Unpacking objects: 100% (31/31), 6.16 KiB | 370.00 KiB/s, done.
+From github.com:ZhangHalfGod/Person_Website
+   f248817..e705f38  main       -> origin/main
+Updating f248817..e705f38
+Fast-forward
+ Code/Module/Main/overlay/ProfileHud.jsx                                       |  11 +--
+ Code/Module/Main/pages/ProfilePage.jsx                                        |   8 +--
+ Code/Module/Main/scene/DoorPair.jsx                                           |   4 +-
+ Code/Module/Main/scene/WalkControls.jsx                                       |   4 +-
+ Code/Module/app/App.jsx                                                       |   2 +
+ Code/Module/app/config/site.js                                                |  31 ++++++---
+ Code/Module/app/overlay/SiteMenu.jsx                                          |  60 +++++++++-------
+ Code/Module/app/pages/LoginPage.jsx                                           | 134 ++++++++++++++++++++++++++++++++++++
+ Code/Module/app/store/sessionStore.js                                         |  71 ++++++++++++++-----
+ Code/Module/door/overlay/RoomHud.jsx                                          |   4 +-
+ Code/Module/door/pages/RoomPage.jsx                                           |   2 +-
+ Code/vite.config.js                                                           |   8 ++-
+ .../\351\230\277\351\207\214\344\272\221_ECS_Nginx.md"                        |  14 ++--
+ 13 files changed, 278 insertions(+), 75 deletions(-)
+ create mode 100644 Code/Module/app/pages/LoginPage.jsx
+root@iZ7xva3ki6uz7x412fcdqpZ:/var/www/Person_Website# npm run build
+npm error code ENOENT
+npm error syscall open
+npm error path /var/www/Person_Website/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/var/www/Person_Website/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /root/.npm/_logs/2026-09-09T03_59_55_439Z-debug-0.log
+root@iZ7xva3ki6uz7x412fcdqpZ:/var/www/Person_Website# 

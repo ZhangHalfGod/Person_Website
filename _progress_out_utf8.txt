@@ -1,0 +1,842 @@
+﻿===== _xlsx_dump.txt =====
+SHEETS: ['鎬昏', '鐩爣涓€_Bake0澶ч潰', '鐩爣浜宊Bake1瀹跺叿', '鐩爣涓塤姘旇川瀵圭収v1', '鐩爣鍥沖鏄庣‘寤舵湡', '鍛ㄨ鍒?]
+
+#### SHEET: 鎬昏
+Person_Website 鎴块棿鐑樼剻涓庡悗缁紑鍙戣鍒掞紙鎸夌洰鏍囨媶鍒嗭級 |  |  |  |  |  |  |  |  |  |  | 
+鏇存柊鏃?| 2026-10-14锛圓sia/Shanghai锛?|  |  |  |  |  |  |  |  |  | 
+椤圭洰 | Person_Website 鈥?Vite+React+R3F 涓汉 Profile 绔欑偣锛屾埧闂磋矾鐢?/room/:doorId |  |  |  |  |  |  |  |  |  | 
+宸查€夊畾璺嚎 | Blender bake 鈫?web锛坙ightmap / AO + UV2锛夈€傛槑纭笉鍋?Unity 瀹炴椂鐑樼剻璺緞銆?|  |  |  |  |  |  |  |  |  | 
+瀵圭収鍥?| room-interior-v1.png 鈥?鐩爣姘旇川锛氭洿鏆楃數褰辨劅瀵规瘮銆佹洿杞湴闈㈠厜姹犮€佺敾鐏煍娲椼€佷功鏋朵功鑴婃洿涓板瘜銆?|  |  |  |  |  |  |  |  |  | 
+寮€鍙戞湇 | http://localhost:5174/room/0锛圴ite锛?|  |  |  |  |  |  |  |  |  | 
+鍏抽敭鏂囨。 | System_doc/3D缇庢湳/绗簩鏈?Blender鐑樼剻杩涚綉椤垫柟妗?md锛汼ystem_doc/3D缇庢湳/绗簩鏈?鍏夊奖璐ㄩ噺璺嚎瀵规瘮.html锛涙湰璁″垝琛?|  |  |  |  |  |  |  |  |  | 
+璐熻矗浜?| John Wilson / Cursor Agent |  |  |  |  |  |  |  |  |  | 
+鐩爣涓€瑙堬紙鍚勭洰鏍囩嫭绔嬫垚琛紝鍕挎贩鎺掞級 |  |  |  |  |  |  |  |  |  |  | 
+鐩爣 | 鍚嶇О | 鐘舵€?| 绐楀彛 | 涓€鍙ヨ瘽 |  |  |  |  |  |  | 
+鐩爣涓€ | Bake0 澶ч潰 | 宸插畬鎴?| 2026-10-14 | shell UV2 + 鍦伴潰/澧欓潰 LM+AO + 鍓嶇 Lit + 鑴氭湰/璁稿彲璇侊紱褰撴櫄鏀跺彛 |  |  |  |  |  |  | 
+鐩爣浜?| Bake1 瀹跺叿 | 鏈紑濮嬶紙涓荤嚎锛?| 2026-10-15锝?026-10-21 | 妗?鍑?鐢绘鐢荤伅鍙扮伅/钘讳簳/涔︽灦 UV2+LM/AO + 鍓嶇瀹跺叿鏉愯川 + 閬垮厤鍙岄噸鍏夌収锛堝綋鍓嶄富绾匡級 |  |  |  |  |  |  | 
+鐩爣涓?| 姘旇川瀵圭収 v1 | 鏈紑濮?| 2026-10-22锝?026-10-26 | 瀵圭収 room-interior-v1.png锛氬姣?鍏夋睜/鐢荤伅鏌旀礂/涔﹁剨锛涘彲閫?IBL 鐐圭紑涓哄瓙椤?|  |  |  |  |  |  | 
+鐩爣鍥?| 鏄庣‘寤舵湡 | 寤舵湡 | 鈥?| 缂栬緫鍣?/ save API / 鐗╃悊 / Houdini路Unity 瀹炴椂 鈥?鏈湡涓嶅仛 |  |  |  |  |  |  | 
+璇存槑 | 鏈〃浠呬綔鎬昏鎽樿銆備换鍔℃槑缁嗗垎鍒銆岀洰鏍囦竴_Bake0澶ч潰銆嶃€岀洰鏍囦簩_Bake1瀹跺叿銆嶃€岀洰鏍囦笁_姘旇川瀵圭収v1銆嶃€岀洰鏍囧洓_鏄庣‘寤舵湡銆嶃€傚懆璁″垝浠呮槧灏勭洰鏍囦簩鈫掔洰鏍囦笁銆?|  |  |  |  |  |  |  |  |  | 
+
+#### SHEET: 鐩爣涓€_Bake0澶ч潰
+鐩爣涓€锛欱ake0 澶ч潰锛堝凡瀹屾垚锛?|  |  |  |  |  |  |  |  |  |  | 
+鐘舵€?| 宸插畬鎴?|  |  |  |  |  |  |  |  |  | 
+瀹屾垚鏃?| 2026-10-14锛圓sia/Shanghai锛?|  |  |  |  |  |  |  |  |  | 
+绐楀彛 | 2026-10-14 锝?2026-10-14 |  |  |  |  |  |  |  |  |  | 
+渚濊禆 | 鎴块棿澶栬 R4 鍩虹嚎宸插畾 |  |  |  |  |  |  |  |  |  | 
+寮€鍙戞湇 | http://localhost:5174/room/0 |  |  |  |  |  |  |  |  |  | 
+涓€鍙ヨ瘽 | room_shell UV2銆佸湴闈?澧欓潰 lightmap+AO銆佸墠绔?floorLit/wainscotLit/upperLit銆乥ookcase.glb銆佸渾瑙掓鑵裤€侀鎵囩伅缃┿€佽鍙瘉涓庣儤鐒欒剼鏈€?|  |  |  |  |  |  |  |  |  | 
+宸插畬鎴愪换鍔℃竻鍗曪紙鍏ㄩ儴宸插畬鎴愶紝鏃ユ湡 2026-10-14锛?|  |  |  |  |  |  |  |  |  |  | 
+浠诲姟ID | 浠诲姟 | 鐘舵€?| 瀹屾垚鏃?| 鏂囦欢/璺緞 | 浜у嚭鐗?| 澶囨敞 |  |  |  |  | 
+B0-01 | room_shell.glb 灞曞紑/鏍￠獙 UV2 | 宸插畬鎴?| 2026-10-14 | assets/ room_shell.glb锛沖bake0_room_shell.py | 绗簩濂?UV 鍙銆佸矝闂磋窛鍙帴鍙?| Bake0 鍩虹嚎 |  |  |  |  | 
+B0-02 | 鍦伴潰 lightmap + AO | 宸插畬鎴?| 2026-10-14 | bake 杈撳嚭璐村浘锛沠loor 鐩稿叧 mesh | 鏌斿拰鍏夋睜涓庢帴瑙﹂槾褰?| 澶ч潰 |  |  |  |  | 
+B0-03 | 澧欓潰 lightmap + AO锛堟姢澧?涓婇儴锛?| 宸插畬鎴?| 2026-10-14 | wainscot / upper wall 璐村浘 | 澧欓潰鍙楀厜涓?AO 鑷劧 | 澶ч潰 |  |  |  |  | 
+B0-04 | 鍓嶇 floorLit / wainscotLit / upperLit | 宸插畬鎴?| 2026-10-14 | R3F 鎴块棿缁勪欢鏉愯川 | 寮€鍙戞湇鍙澶ч潰鐑樼剻 | Vite :5174/room/0 |  |  |  |  | 
+B0-05 | bookcase.glb 鎺ュ叆鎴块棿 | 宸插畬鎴?| 2026-10-14 | bookcase.glb | 涔︽灦妯″瀷灏变綅锛堢粏鐑ゅ綊鐩爣浜岋級 | 妯″瀷鍒颁綅 |  |  |  |  | 
+B0-06 | 鍦嗚妗岃吙璋冩暣 | 宸插畬鎴?| 2026-10-14 | 妗屾ā鍨嬫簮鏂囦欢/瀵煎嚭 | 妗岃吙鍦嗚瑙傛劅杈炬爣 | 澶栬灏忎慨 |  |  |  |  | 
+B0-07 | 椋庢墖鐏僵璋冩暣 | 宸插畬鎴?| 2026-10-14 | 澶╄姳椋庢墖/鐏僵妯″瀷 | 鐏僵褰㈡€佸彲鎺ュ彈 | 澶栬灏忎慨 |  |  |  |  | 
+B0-08 | 鐑樼剻鑴氭湰 _bake0_room_shell.py / _bake0_rebake.py | 宸插畬鎴?| 2026-10-14 | 鑴氭湰鐩綍锛堢浜屾湡鐩稿叧锛?| 鍙鐜?Bake0 娴佺▼ | 鍚庣画 Bake1 澶嶇敤鐏厜鎬濊矾 |  |  |  |  | 
+B0-09 | 璁稿彲璇佹潯鐩洿鏂?| 宸插畬鎴?| 2026-10-14 | licenses 鏂囦欢 | 鏂板/鍙樻洿璧勪骇鏈夎鍙瘉璁板綍 | 鍚堣 |  |  |  |  | 
+楠屾敹缁撹 | Bake0 褰撴櫄瀹屾垚锛涘ぇ闈?LM+AO 涓庡墠绔?Lit 宸插湪寮€鍙戞湇鍙瑙堛€傛皵璐ㄤ笌瀵圭収鍥惧樊璺濆睘棰勬湡锛屼笉鍦ㄦ湰鐩爣鏃犻檺杩斿伐锛涘鍏风儤鐒欒鐩爣浜屻€?|  |  |  |  |  |  |  |  |  | 
+
+#### SHEET: 鐩爣浜宊Bake1瀹跺叿
+鐩爣浜岋細Bake1 瀹跺叿锛堝綋鍓嶄富绾?路 鏈紑濮嬶級 |  |  |  |  |  |  |  |  |  |  | 
+鐘舵€?| 杩涜涓紙涓婚」宸茶惤鍦帮級 |  |  |  |  |  |  |  |  |  | 
+绐楀彛 | 2026-10-15 锝?2026-10-21 |  |  |  |  |  |  |  |  |  | 
+棰勪及宸ユ椂 | 绾?28.5h锛堟瘡鏅?2鈥?h + 鍛ㄦ湯鍔犵爜锛岀害 5鈥? 涓棩鍘嗘棩锛?|  |  |  |  |  |  |  |  |  | 
+渚濊禆 | 鐩爣涓€ Bake0 宸插畬鎴愶紙澶嶇敤鍚屽 bake lights / 涓栫晫鍧愭爣锛?|  |  |  |  |  |  |  |  |  | 
+涓€鍙ヨ瘽 | 妗?鍑?UV2+LM锛涚敾妗?鐢荤伅/鍙扮伅 512鈥?K锛涘ぉ鑺辫椈浜?AO锛涗功鏋跺苟鍏ュ悓濂楃伅鍏夛紱鍓嶇瀹跺叿鏉愯川锛涚ǔ瀹氬悗閬垮厤鍙岄噸鍏夌収銆?|  |  |  |  |  |  |  |  |  | 
+浠诲姟鏄庣粏锛堟湭瀹屾垚椤逛笉寰楁爣宸插畬鎴愶級 |  |  |  |  |  |  |  |  |  |  | 
+浠诲姟ID | 浠诲姟 | 浼樺厛绾?| 棰勪及灏忔椂 | 璁″垝鏃?| 鐘舵€?| 鏂囦欢/璺緞 | 楠屾敹鏍囧噯 |  |  |  | 
+B1-01 | 鐩樼偣瀹跺叿璧勪骇涓?UV2 缂哄彛锛堟銆佸嚦銆佺敾妗嗐€佺敾鐏€佸彴鐏€佷功鏋讹級 | P0 | 1.5 | 2026-10-15 | 宸插畬鎴?| assets/ 鐩稿叧 glb锛涘鐓?Bake0 鑴氭湰杈撳嚭娓呭崟 | 鍒楀嚭闇€ UV2/LM 鐨?mesh 娓呭崟涓庣洰鏍囧垎杈ㄧ巼锛涚‘璁や笌 room_shell 鐏厜甯冨眬涓€鑷?|  |  |  | 
+B1-02 | 妗?鍑筹細灞曞紑 UV2锛屽噯澶?bake 鐢ㄥ壇鏈?| P0 | 3 | 2026-10-15 | 宸插畬鎴?| Blender 鍦烘櫙 / 妗屽嚦婧愭枃浠讹紱鍚庣画瀵煎嚭 glb | UV2 鏃犱弗閲嶉噸鍙狅紱宀涢棿璺濆彲鎺ュ彈锛涘鍑哄悗 R3F 鍙绗簩濂?UV |  |  |  | 
+B1-03 | 妗?鍑筹細鐑樼剻 lightmap锛堝惈蹇呰 AO锛?| P0 | 3.5 | 2026-10-16 | 宸插畬鎴?| bake 杈撳嚭璐村浘鐩綍锛涘鐢?鎵╁睍 _bake0_rebake.py 鎬濊矾 | 妗岄潰/鍑抽潰鏈夋竻鏅版煍鍜屽厜鏂戜笌鎺ヨЕ闃村奖锛涙棤澶ч潰绉櫔鐐规垨榛戣竟 |  |  |  | 
+B1-04 | 鐢绘 + 鐢荤伅锛?12鈥?K lightmap/AO | P0 | 3 | 2026-10-17 | 宸插畬鎴?| 鐢绘/鐢荤伅妯″瀷涓庤创鍥撅紱鐩爣 512 鎴?1K | 鐢荤伅涓嬫湁鏌旀礂鐥曡抗锛涚敾妗嗚竟瑙?AO 鑷劧锛涘垎杈ㄧ巼鎸夊彲瑙侀潰绉€夊瀷鏈夋嵁 |  |  |  | 
+B1-05 | 鍙扮伅锛?12鈥?K lightmap/AO | P0 | 2.5 | 2026-10-17 | 宸插畬鎴?| 鍙扮伅妯″瀷涓庤创鍥?| 鐏僵/搴曞骇鍙楀厜鍚堢悊锛涗笌妗岄潰 LM 鏂瑰悜涓€鑷达紝涓嶆姠鎴?|  |  |  | 
+B1-06 | 澶╄姳钘讳簳锛氳ˉ鍏?AO锛堝繀瑕佹椂灞€閮?LM锛?| P1 | 2.5 | 2026-10-18 | 宸插畬鎴?| room_shell 澶╄姳/钘讳簳鐩稿叧 mesh | 钘讳簳鍑瑰鏆楅儴鍙锛涗笌 Bake0 澧?鍦颁笉鍐茬獊锛涙帴缂濇棤鏄庢樉鏂眰 |  |  |  | 
+B1-07 | 涔︽灦骞跺叆鍚屼竴濂?bake lights 閲嶇儰/瀵归綈 | P0 | 3.5 | 2026-10-18 | 宸插畬鎴?| bookcase.glb锛涗笌 Bake0 鐏厜/涓栫晫鍧愭爣瀵归綈 | 涔﹁剨鍙楀厜鏇翠赴瀵岋紱闃村奖鏂瑰悜涓庢埧闂村ぇ闈竴鑷达紱鏃犳紓娴劅 |  |  |  | 
+B1-08 | 鍓嶇锛氬鍏锋潗璐ㄦ帴鍏?LM/AO锛坱able/stool/frame/lamps/bookcase锛?| P0 | 4 | 2026-10-19 | 宸插畬鎴?| R3F 鎴块棿缁勪欢锛涚被姣?floorLit/wainscotLit/upperLit | 寮€鍙戞湇鍙瀹跺叿鐑樼剻缁撴灉锛涙潗璐ㄥ弬鏁板彲璋冿紱鏃犵櫧妯?绮夌传缂鸿创鍥?|  |  |  | 
+B1-09 | 绋冲畾鍚庡叧闂?閬垮厤鍙岄噸鍏夌収锛堝疄鏃剁伅涓?lightmap 鍙犲姞锛?| P0 | 2 | 2026-10-20 | 宸插畬鎴?| 鐏厜涓庢潗璐ㄧ浉鍏冲墠绔唬鐮?| 鍚屼竴琛ㄩ潰涓嶅啀銆岃繃鏇濆彔鍔犮€嶏紱鏆楅儴浠嶅彲璇伙紱鍒囨崲寮€鍏虫垨閰嶇疆鏈夋枃妗ｈ鏄?|  |  |  | 
+B1-10 | Bake1 璧勪骇瀵煎嚭銆佷綋绉鏌ャ€乴icenses 鍚屾 | P1 | 1.5 | 2026-10-20 | 宸插畬鎴?| glb/璐村浘锛沴icenses 鏂囦欢 | 浠撳簱鍙鐜帮紱璐村浘灏哄涓庡懡鍚嶈鑼冿紱璁稿彲璇佹潯鐩笌鏂板璧勪骇涓€鑷?|  |  |  | 
+B1-11 | Bake1 楠屾敹鎴浘锛?room/0 澶氳搴?vs Bake0 | P1 | 1.5 | 2026-10-21 | 鏈紑濮?| 鎴浘鐩綍锛堝缓璁?System_doc/3D缇庢湳/绗簩鏈?screenshots/锛?| 鑷冲皯 4 瑙掑害锛氬叏鏅€佹鍖恒€佷功鏋躲€佺敾澧欙紱闄勭畝鐭?diff 璇存槑 |  |  |  | 
+ | 鍚堣锛圔ake1 棰勪及锛?|  | 28.5 | 2026-10-15 锝?2026-10-21 | 鏈紑濮?|  | 绾?28.5h锛涘畬鎴愬悗鏂瑰彲杩涘叆鐩爣涓夋皵璐ㄥ鐓?|  |  |  | 
+鏈洰鏍囬闄╋紙浠?Bake1锛?|  |  |  |  |  |  |  |  |  |  | 
+椋庨櫓 | 搴斿 |  |  |  |  |  |  |  |  |  | 
+妗屽嚦 UV2 閲嶅彔/宀涜繃瀵?鈫?鐑橀粦鎴栨笚鑹?| Bake 鍓嶆鏌?UV2锛涘矝闂磋窛锛涢棶棰?mesh 鍗曠嫭 512 鍐嶅悎 |  |  |  |  |  |  |  |  |  | 
+瀹跺叿 bake 鐏厜涓?Bake0 涓栫晫鍧愭爣涓嶄竴鑷?鈫?闃村奖鏂瑰悜鎵撴灦 | 澶嶇敤鍚屼竴鐏厜甯冨眬/鑴氭湰鍙傛暟锛涗功鏋跺苟鍏ュ悓濂?lights |  |  |  |  |  |  |  |  |  | 
+鍓嶇瀹炴椂鐏?+ lightmap 鍙岄噸鍙犲姞杩囨洕 | Bake1 绋冲畾鍚庢樉寮忓叧闂垨闄嶆潈瀹炴椂鐏紱鐣欓厤缃紑鍏充笌娉ㄩ噴 |  |  |  |  |  |  |  |  |  | 
+渚ч」鐩椂闂寸鐗囧寲锛?鈥? 鏃ョ獥鍙ｈ鎵撴柇 | 浠诲姟鎸夋櫄闂村彲浜や粯鍒囩墖锛涗紭鍏?P0锛涘懆鏈泦涓儰涓庢帴鏉愯川 |  |  |  |  |  |  |  |  |  | 
+璐村浘浣撶Н鑶ㄨ儉鎷栨參 Vite/棣栧睆 | 瀹跺叿 512鈥?K 鎸夊彲瑙佸害閫夊瀷锛涘帇缂╀笌鍛藉悕瑙勮寖锛涢獙鏀舵煡浣撶Н |  |  |  |  |  |  |  |  |  | 
+
+#### SHEET: 鐩爣涓塤姘旇川瀵圭収v1
+鐩爣涓夛細姘旇川瀵圭収 v1锛堜緷璧栫洰鏍囦簩瀹屾垚鍚庯級 |  |  |  |  |  |  |  |  |  |  | 
+鐘舵€?| 杩涜涓紙涓婚」宸茶皟锛?|  |  |  |  |  |  |  |  |  | 
+绐楀彛 | 2026-10-22 锝?2026-10-26 |  |  |  |  |  |  |  |  |  | 
+渚濊禆 | 鐩爣浜?Bake1 瀹跺叿楠屾敹閫氳繃 |  |  |  |  |  |  |  |  |  | 
+瀵圭収鍥?| room-interior-v1.png |  |  |  |  |  |  |  |  |  | 
+涓€鍙ヨ瘽 | 璋冨弬/灞€閮ㄥ皬骞呴噸鐑や互璐磋繎瀵圭収鍥撅細鏇存殫鐢靛奖鎰熷姣斻€佹洿杞湴闈㈠厜姹犮€佺敾鐏煍娲椼€佷功鏋朵功鑴婃洿涓板瘜锛涗笉鍋氭柊鍔熻兘銆?|  |  |  |  |  |  |  |  |  | 
+涓讳换鍔★紙姘旇川璋冨弬锛?|  |  |  |  |  |  |  |  |  |  | 
+浠诲姟ID | 浠诲姟 | 浼樺厛绾?| 璁″垝鏃?| 鐘舵€?| 瀵圭収瑕佺偣 | 浜у嚭鐗?| 楠屾敹鏍囧噯 |  |  |  | 
+G3-01 | 寤虹珛瀵圭収鍩虹嚎锛氬瑙掑害鎴浘 vs room-interior-v1.png | P0 | 2026-10-22 | 宸插畬鎴?| 鍏ㄦ櫙/妗屽尯/涔︽灦/鐢诲 | 瀵圭収琛?+ 鎴浘 | 宸窛娓呭崟鎴愭枃锛屼笉鐩存帴寮€鏂板姛鑳?|  |  |  | 
+G3-02 | 鏆楅儴瀵规瘮 / 鐢靛奖鎰燂細鏇濆厜銆佸姣斻€佹殫閮ㄦ姮鍗囧厠鍒?| P0 | 2026-10-22锝?3 | 宸插畬鎴?| 鏇存殫鐢靛奖鎰熷姣?| 鏉愯川/鍚庡鐞嗗弬鏁拌褰?| 鏆楅儴鏇存繁浣嗕粛鍙锛涗笉杩囨洕楂樺厜 |  |  |  | 
+G3-03 | 鍦伴潰杞厜姹狅細LM 寮哄害/妯＄硦鎴栧眬閮ㄥ皬骞呴噸鐑?| P0 | 2026-10-23锝?4 | 宸插畬鎴?| 鏇磋蒋鍦伴潰鍏夋睜 | 璋冨弬鎴栧眬閮ㄨ创鍥?| 鍏夋睜杈圭紭鏇存煍锛涗笌瀹跺叿鎺ヨЕ闃村奖鍗忚皟 |  |  |  | 
+G3-04 | 鐢荤伅鏌旀礂锛氱敾妗?鐢荤伅鍖哄煙 LM 涓庢潗璐ㄥ井璋?| P0 | 2026-10-24 | 宸插畬鎴?| 鐢荤伅鏌旀礂 | 璋冨弬璁板綍 + 鎴浘 | 鐢荤伅涓嬫湁鍙鏌旀礂锛屼笉鍒虹溂 |  |  |  | 
+G3-05 | 涔︽灦涔﹁剨缁嗚妭锛氫功鑴婂彈鍏?鑹查樁/灞€閮ㄧ粏鑺?| P0 | 2026-10-25 | 鏈紑濮?| 涔﹁剨鏇翠赴瀵?| 璋冨弬鎴栧眬閮ㄩ噸鐑?| 涔﹁剨灞傛姣?Bake1 鍒濈増鏇翠赴瀵?|  |  |  | 
+G3-06 | 姘旇川鏀跺彛楠屾敹锛氬鐓у浘骞舵帓 + 鍐崇瓥鏄惁澶熺敤 | P0 | 2026-10-26 | 宸插畬鎴?| 鏁翠綋姘旇川 | 楠屾敹璇存槑 | 浠ユ埅鍥惧鐓т负鍑嗘敹鍙ｏ紱涓嶄负瀹岀編鏃犻檺閲嶇儰 |  |  |  | 
+鍙€夊瓙椤癸細IBL 鐐圭紑锛堝彲璺宠繃锛?|  |  |  |  |  |  |  |  |  |  | 
+浠诲姟ID | 浠诲姟 | 浼樺厛绾?| 璁″垝鏃?| 鐘舵€?| 璇存槑 | 浜у嚭鐗?| 楠屾敹鏍囧噯 |  |  |  | 
+G3-IBL-01 | 璇勪及杞婚噺 IBL/鐜鍙嶅皠鏄惁鐮村潖宸茬儰姘涘洿 | P2 | 2026-10-27锛堝彲閫夛級 | 璺宠繃 | 浠呭湪涓讳换鍔¤揪鏍囧悗鑰冭檻锛涢粯璁ゅ厠鍒?| 璇勪及绗旇 | 鏄庣‘鍋氭垨涓嶅仛锛屾湁缁撹 |  |  |  | 
+G3-IBL-02 | 鑻ュ仛锛氬姞 IBL 寮€鍏充笌鏋佽交鍙嶅皠鐐圭紑 | P2 | 2026-10-27锝?9锛堝彲閫夛級 | 璺宠繃 | 鍙烦杩囷紱鏄撶牬鍧忔皼鍥村垯鐩存帴璺宠繃 | 寮€鍏虫垨璺宠繃璇存槑 | 榛樿鍏虫垨鏂囨。鍐欐槑璺宠繃鐞嗙敱 |  |  |  | 
+杈圭晫 | 鏈洰鏍囧彧鍋氳皟鍙備笌蹇呰灞€閮ㄩ噸鐑わ紱涓嶄负杩藉鐓у浘閲嶅仛鏁存埧闂存嫇鎵戯紙缁撴瀯鍙樻洿闇€鏂伴噷绋嬬锛夈€傚ぇ闈互鐩爣涓€涓哄熀绾匡紝涓嶆帹缈?Bake0銆?|  |  |  |  |  |  |  |  |  | 
+
+#### SHEET: 鐩爣鍥沖鏄庣‘寤舵湡
+鐩爣鍥涳細鏄庣‘寤舵湡 / 鏈湡涓嶅仛 |  |  |  |  |  |  |  |  |  |  | 
+鐘舵€?| 寤舵湡锛堟槑纭笉鍋氾級 |  |  |  |  |  |  |  |  |  | 
+绐楀彛 | 鈥旓紙鏈湡鍙婂彲棰勮鏈潵涓嶅仛锛?|  |  |  |  |  |  |  |  |  | 
+涓€鍙ヨ瘽 | 鍐呭缂栬緫鍣ㄣ€乻ave API銆佺墿鐞嗐€丠oudini/Unity 瀹炴椂鍏夌収 鈥?涓€寰嬫悂缃紝閬垮厤鑼冨洿钄撳欢銆?|  |  |  |  |  |  |  |  |  | 
+寤舵湡娓呭崟锛堜粎銆屼笉鍋?寤舵湡銆嶏紝鏃犲畬鎴愬嬀閫夛級 |  |  |  |  |  |  |  |  |  |  | 
+椤?| 璇存槑 | 鐘舵€?| 搴斿 |  |  |  |  |  |  |  | 
+缁樼敾/榛戞澘鍐呭缂栬緫鍣?| 鍐呭鍒涗綔宸ュ叿閾?| 涓嶅仛 | 鍗犱綅浜や簰淇濇寔鍗冲彲锛涙湰鏈熷強鍙瑙佹湭鏉ヤ笉鍋?|  |  |  |  |  |  |  | 
+鎴块棿 save / 鎸佷箙鍖?API | 鍚庣瀛樻。涓庡悓姝?| 涓嶅仛 | 鏃犲悗绔瓨妗ｉ渶姹傦紱涓嶅仛 |  |  |  |  |  |  |  | 
+鐗╃悊浠跨湡 | 纰版挒銆佸垰浣撶瓑 | 寤舵湡 | 瑙傛劅涓庣儤鐒欎紭鍏堬紱鐗╃悊鏃犻檺鏈熸悂缃?|  |  |  |  |  |  |  | 
+Houdini 娴佺▼ | 绋嬪簭鍖?閲嶆嫇鎵戠瓑閲嶅伐鍏烽摼 | 寤舵湡 | 褰撳墠璧勪骇涓?Blender bake 璺緞瓒冲锛涗笉寮曞叆 |  |  |  |  |  |  |  | 
+Unity 瀹炴椂鍏夌収璺嚎 | 鍒囨崲寮曟搸/瀹炴椂鐑樼剻 | 涓嶅仛 | 宸查€夊畾 Blender bake 鈫?web锛涘姣旀枃妗ｄ粎浣滃喅绛栧瓨妗ｏ紝涓嶅垏鎹?|  |  |  |  |  |  |  | 
+涓恒€屽畬缇庡鐓?v1銆嶉噸鍋氭暣鎴块棿鎷撴墤 | 缁撴瀯绾ц繑宸?| 涓嶅仛 | 鍙皟 LM/鏉愯川/灞€閮ㄩ噸鐑わ紱缁撴瀯鍙樻洿闇€鏂伴噷绋嬬璇勪及 |  |  |  |  |  |  |  | 
+璇存槑 | 鏈〃涓嶆槸寰呭姙闃熷垪銆傚嚭鐜版柊闇€姹傛椂鍙﹀紑璇勪及锛屼笉寰楅粯璁ゅ苟鍏ョ洰鏍囦簩/涓夈€?|  |  |  |  |  |  |  |  |  | 
+
+#### SHEET: 鍛ㄨ鍒?
+鍛ㄨ鍒掞紙浠呮槧灏勭洰鏍囦簩 鈫?鐩爣涓夛級 |  |  |  |  |  |  |  |  |  |  | 
+璇存槑锛歐0 涓?Bake0 鏀跺彛鏃ワ紙鐩爣涓€宸插畬鎴愶級锛沇1=鐩爣浜岋紱W2=鐩爣涓夛紱鍙€?IBL 鎸傚湪鐩爣涓夊瓙椤广€傚欢鏈熼」涓嶆帓杩涘懆璁″垝銆?|  |  |  |  |  |  |  |  |  |  | 
+鍛ㄦ | 鏃ユ湡鑼冨洿 | 瀵瑰簲鐩爣 | 鏈懆鐩爣 | 鍏抽敭浜у嚭 |  |  |  |  |  |  | 
+W0锛堟敹鍙ｏ級 | 2026-10-14 | 鐩爣涓€锛堝凡瀹屾垚锛?| Bake0 鏀跺彛涓庤鍒掕惤鐩橈紱纭 Bake1 鑼冨洿 | Bake0 宸蹭氦浠橈紱鏈鍒?xlsx锛涘紑鍙戞湇鍙瑙堝ぇ闈?LM |  |  |  |  |  |  | 
+W1 | 2026-10-15 锝?2026-10-21 | 鐩爣浜宊Bake1瀹跺叿 | 瀹屾垚瀹跺叿 UV2+LM/AO銆佸墠绔潗璐ㄣ€侀伩鍏嶅弻閲嶅厜鐓с€侀獙鏀舵埅鍥?| 鏇存柊 glb/璐村浘锛涘墠绔鍏?Lit锛涢獙鏀舵埅鍥撅紱licenses |  |  |  |  |  |  | 
+W2 | 2026-10-22 锝?2026-10-26 | 鐩爣涓塤姘旇川瀵圭収v1 | 瀵圭収 room-interior-v1.png 璋冨弬锛氬姣斻€佸厜姹犮€佺敾鐏煍娲椼€佷功鑴?| 璋冨弬璁板綍 + 瀵圭収鎴浘锛涘繀瑕佹椂灞€閮ㄥ皬骞呴噸鐑?|  |  |  |  |  |  | 
+W2+锛堝彲閫夛級 | 2026-10-27 锝?2026-10-29 | 鐩爣涓?路 鍙€?IBL | 璇勪及/鏋佽交 IBL 鎴栬烦杩囷紱缂撳啿鎵熬 | IBL 寮€鍏虫垨璺宠繃璇存槑锛涙枃妗ｅ榻?|  |  |  |  |  |  | 
+椋庨櫓鎻愮ず锛堝懆缁村害锛?|  |  |  |  |  |  |  |  |  |  | 
+W1 椋庨櫓 | 鏅氶棿鏃堕棿涓嶈冻锛沀V2 閲嶅彔鐑橀粦锛涚伅鍏変笘鐣屽潗鏍囦笌 Bake0 涓嶄竴鑷?鈫?浼樺厛 P0锛屽鐢ㄥ悓濂?lights |  |  |  |  |  |  |  |  |  | 
+W2 椋庨櫓 | 杩囧害璋冨弬鎷栧欢鏀跺彛锛涘疄鏃剁伅鍥炴疆閫犳垚鍙岄噸鐓ф槑 鈫?浠ユ埅鍥惧鐓ф敹鍙ｏ紝涓嶄负瀹岀編鏃犻檺閲嶇儰 |  |  |  |  |  |  |  |  |  | 
+===== _progress_dump.txt =====
+phase2=D:\trae_git\Person_Website\System_doc\3D缇庢湳\绗簩鏈?
+Bake1钀藉湴璇存槑.md	1955
+Bake2姘旇川瀵圭収璇存槑.md	3843
+Blender鐑樼剻杩涚綉椤垫柟妗?md	11967
+UI璁捐瑙勮寖.md	917
+_bake0_rebake.py	3943
+_bake0_room_shell.py	19822
+_bake1_furniture.py	16263
+_bake2_floor_pools.py	9466
+_build_phase2_assets.py	7531
+_build_table_stool_lamp.py	16255
+_mark_bake1_xlsx.py	691
+_mark_bake2_xlsx.py	1078
+_polish_floor_lightmap.py	2696
+bake2_room0_stable.png	450770
+room_phase2.blend	12361275
+room_phase2.blend1	11220840
+浠诲姟璁″垝.html	6457
+鎴块棿鐑樼剻涓庡悗缁紑鍙戣鍒?xlsx	19714
+鎴块棿椤佃寖鍥?md	770
+
+===== Bake2姘旇川瀵圭収璇存槑.md =====
+# Bake2 / 鐩爣涓夛細姘旇川瀵圭収 v1锛?026-10-15锛?
+
+> 瀵圭収 `System_doc/door_Page/room-interior-v1.png`銆? 
+> **鏈绉板儚绱犵骇瀵归綈**锛涙湭閲嶇儤澧欏３/瀹跺叿鍏ㄥ LM銆?
+
+## xlsx銆岀洰鏍囦笁_姘旇川瀵圭収v1銆嶇姸鎬?
+
+| ID | 鐘舵€?| 璇存槑 |
+|----|------|------|
+| 琛ㄥご鐘舵€?| 杩涜涓紙涓婚」宸茶皟锛?| 鏈叏鍕俱€屽叏閮ㄥ畬鎴愩€?|
+| G3-01 | 宸插畬鎴?| 骞舵帓瀵圭収娓呭崟瑙佷笅 |
+| G3-02 | 宸插畬鎴?| 鍘荤伆闆撅細鎾?hemi/dir锛涘帇 ambient锛汚CES + exposure |
+| G3-03 | 宸插畬鎴?| 鍦版澘灞€閮ㄩ噸鐑?+ polish锛涗粛鏈夋畫浣欏櫔鐐?妞渾涓嶅鐩爣鍥炬瀬鑷?|
+| G3-04 | 宸插畬鎴?| 鐢?鐧芥澘 Spot 娲楀厜 + 闈㈡澘鏆?emissive |
+| G3-05 | 鏈紑濮?| 閲戞闆曡姳鏈仛锛涙鑴?Bake0 宸叉湁鍦嗘鼎锛屾湭鍐嶆敼鍑犱綍 |
+| G3-06 | 宸插畬鎴?| 鏈鏄?|
+| G3-IBL-01/02 | 璺宠繃 | 澶栭摼 HDR 涓嶅彲闈犱笖鏄撴姮榛?|
+
+xlsx锛歚python System_doc/3D缇庢湳/绗簩鏈?_mark_bake2_xlsx.py`锛堝厛鍏?Excel锛?
+
+## 鍏抽敭鏁板€硷紙绋冲畾鎬侊級
+
+| 椤?| 鍊?|
+|----|-----|
+| `toneMapping` | ACESFilmic |
+| `toneMappingExposure` | `0.92` |
+| fog | `#040506`锛宯ear 18 / far 32 |
+| ambient | warm `#1c140e`锛宻table 鈮?`0.047` |
+| 澶╄姳鐐瑰厜 stable | `15` / `11.5` / fill `4.2` |
+| 鐢荤伅 Spot stable | `9` / `9.5`锛宲enumbra 鈮?`0.9` |
+| **`floorLit.lightMapIntensity`** | **`1.28`**锛堥噸鐑樺悗浠?1.55 涓嬭皟锛岄槻鍙岃锛?|
+| `wainscotLit` / `upperLit` LM | `0.58` / `0.30` |
+| 瀹跺叿 LM | table `0.85` 路 stool `0.78` 路 bookcase `0.75` |
+| canvas/board emissiveIntensity | `0.22` / `0.20` |
+| IBL | 璺宠繃 |
+
+## G3-03 鍦版澘鐏锛堟湰杞級
+
+### Bake 鍙傛暟锛坄_bake2_floor_pools.py`锛?
+- 浠?`BakeFloor`锛欴IFFUSE lightmap + AO锛?*涓嶇儤澧?瀹跺叿**
+- 澶╄姳鏀逛负 SPOT锛圕eilA/B energy 950/720锛宻pot_blend 鈮?0.9锛宻oft size 鈮?0.5锛?
+- World fill `0.006`锛涘叾瀹?Bake 鐐瑰厜鍘嬩綆
+- Cycles samples **96**锛圠M锛? 48锛圓O锛夛紝`use_denoising=True`锛宮argin **14**锛?048虏
+- 鍚庡鐞嗭細`_polish_floor_lightmap.py`锛坢edian+gauss denoise銆佸弻妞渾杞鍙犲姞銆乻oft-knee 楂樺厜锛?
+
+### 浜у嚭
+- `Code/public/textures/door/room_floor_lightmap.jpg`锛坄?v=g3-floor`锛?
+- `Code/public/textures/door/room_floor_ao.jpg`锛坄?v=g3-floor`锛?
+
+### 浠嶅樊锛堣瘹瀹烇級
+1. 鐩稿鐩爣鍥撅紝鍙屾き鍦嗙伅濉樺垎绂诲害浠嶄笉瓒筹紙鍋忎腑蹇冭繛鐗囨睜锛夈€?
+2. Cycles 瓒呮椂鍚?MCP 鏂紑锛孫IDN 璐ㄩ噺鏈簩娆℃姮閲囨牱楠岃瘉锛汮PG 浠嶆湁杞诲井棰楃矑銆?
+3. 涓櫙妗屽湴鍙鎬т粛鐣ュ帇锛堝埢鎰忔湭鍔犲喎 hemi锛夈€?
+
+## 骞舵帓瀵圭収锛堟€伙級
+
+### 宸叉帴杩?
+1. 鏆楅儴鏃犲喎鐏伴浘锛屼笂澧欑數褰辨劅娣遍粦銆?
+2. 鐢绘/鐧芥澘杞竟娲楀厜銆?
+3. 鍦版澘鏈夋洿鏄庢樉鐨勬殩鑹茬伅濉樹笌瀹跺叿鎺ヨЕ鏆楅儴锛堢浉瀵?Bake0 骞抽摵 LM锛夈€?
+4. 闂伅宄板€?鈫?绋冲畾娈嬪厜锛屾湭鐖嗙櫧鍙岃銆?
+5. 鏆栫惀鐝€鑹叉俯鍚屽悜銆?
+
+### 浠嶅樊
+1. 鐏妞渾鏋佽嚧骞插噣搴?/ 鍙屾睜鍒嗙銆?
+2. G3-05 閲戞闆曡姳鍑犱綍銆?
+3. 涔︽煖鏋跺唴寰眰娆°€?
+4. 鍦版澘缂庨潰楂樺厜鏉★紙IBL 宸茶烦杩囷級銆?
+
+## 鏀瑰姩鏂囦欢
+
+- `Code/public/textures/door/room_floor_lightmap.jpg`
+- `Code/public/textures/door/room_floor_ao.jpg`
+- `Code/Module/door/scene/useRoomMaterials.js`锛坒loor LM `1.28`锛宍?v=g3-floor`锛?
+- `Code/Module/door/scene/FlickerLights.jsx`锛坄floorLit: 1.28`锛?
+- `System_doc/3D缇庢湳/绗簩鏈?_bake2_floor_pools.py`
+- `System_doc/3D缇庢湳/绗簩鏈?_polish_floor_lightmap.py`
+- `System_doc/3D缇庢湳/绗簩鏈?Bake2姘旇川瀵圭収璇存槑.md`
+- `System_doc/3D缇庢湳/绗簩鏈?_mark_bake2_xlsx.py`
+
+## 鐩爣涓€锝炰笁鏀跺彛锛堜笁鍙ワ級
+
+1. **Bake0 澹?+ Bake1 瀹跺叿 LM/AO 宸茶繘缃戦〉**锛岀ǔ瀹氭€佹潗璐ㄧ绾块攣瀹氾紙鐦?GLB + JPG UV2锛夈€? 
+2. **鐩爣涓夋皵璐ㄤ富璋?+ 鍦版澘灞€閮ㄩ噸鐑樺凡钀藉湴**锛岃鎰熸槑鏄惧ソ浜庝粎 Bake0锛涗笌 v1 浠嶆湁鐏/鍑犱綍宸窛浣嗗彲涔﹂潰鏀跺伐銆? 
+3. **鐩爣鍥涙槑纭笉鍋?*锛汫3-05 / 鍙€?IBL 涓嶉樆濉炰竴鏈熸敹鍙ｃ€?
+
+
+===== Bake1钀藉湴璇存槑.md =====
+# Bake1 钀藉湴璇存槑锛?026-10-14锛?
+
+> 瀵圭収 xlsx銆岀洰鏍囦簩_Bake1瀹跺叿銆嶃€備富椤瑰凡钀藉湴锛?*鏈绉板榻?room-interior-v1**銆? 
+> 鑻ヨ〃鐘舵€佹湭鑷姩鍕鹃€夛紙xlsx 琚?Excel 鍗犵敤浼?PermissionError锛夛紝鍏堝叧闂琛ㄥ啀璺戯細  
+> `python System_doc/3D缇庢湳/绗簩鏈?_mark_bake1_xlsx.py`  
+> 寤鸿鍕撅細B1-01锝濨1-10銆屽凡瀹屾垚銆嶏紱B1-11 楠屾敹鎴浘鐩綍淇濇寔鏈仛銆?
+
+## 浠诲姟鐘舵€佸缓璁?
+
+| ID | 鐘舵€?|
+|----|------|
+| B1-01锝濨1-10 | 宸插畬鎴?|
+| B1-11 楠屾敹鎴浘鐩綍 | 鏈仛锛堝彲閫夛級 |
+
+## 浜у嚭璺緞
+
+### 鑴氭湰
+- `System_doc/3D缇庢湳/绗簩鏈?_bake1_furniture.py`
+
+### 璐村浘 `Code/public/textures/door/`
+- `table_lightmap.jpg` / `table_ao.jpg`锛?024锛?
+- `stool_lightmap.jpg` / `stool_ao.jpg`锛?12锛?
+- `bookcase_lightmap.jpg` / `bookcase_ao.jpg`锛?024锛?
+- `picture_frame_lightmap.jpg` / `picture_frame_ao.jpg`锛?12锛?
+- `picture_lamp_lightmap.jpg` / `picture_lamp_ao.jpg`锛?12锛?
+- `table_lamp_lightmap.jpg` / `table_lamp_ao.jpg`锛?12锛?
+- `ceiling_coffers_lightmap.jpg` / `ceiling_coffers_ao.jpg`锛?024锛?
+
+### GLB `Code/public/models/`
+- 鐦?GLB锛圲V2锛屾棤鍐呭祵鑹插浘锛夛細`table.glb` `stool.glb` `bookcase.glb`
+  `picture_frame.glb` `picture_lamp.glb` `ceiling_coffers.glb`
+- 渚嬪锛歚table_lamp.glb` = Poly Haven `desk_lamp_arm_01`锛堝唴宓?PBR锛? UV2锛? 
+  LM/AO 浠嶄负鐙珛 JPG `table_lamp_lightmap.jpg` / `table_lamp_ao.jpg`
+
+### 鍓嶇
+- `Code/Module/door/scene/useRoomMaterials.js`锛坄*Lit` + LM/AO锛?
+- `Furniture.jsx` `Painting.jsx` `TableLamp.jsx` `RoomInterior.jsx` `FlickerLights.jsx` `bakeMaps.js`
+- `Code/public/licenses.txt`
+
+## 绾﹀畾
+- 鐑樼ǔ瀹氭€?Bake Lights锛堜笌 Bake0 鍚屼竴濂楋級銆?
+- 鍏ュ満浠嶆殫鈫掍寒鎶疄鏃剁伅鍒板嘲鍊硷紱瀹跺叿 LM 寮哄害涓瓑锛屽噺杞诲弻璁°€?
+- 鏈噸鐑?`room_shell`銆?
+
+## 鐩爣涓?
+瑙?`Bake2姘旇川瀵圭収璇存槑.md`锛堝墠绔皟鍙備负涓伙紱鍦版澘鐏鑻ヨ鏇磋创鐩爣鍥惧啀灞€閮ㄩ噸鐑橈級銆?
+
+
+===== Blender鐑樼剻杩涚綉椤垫柟妗?md =====
+# Blender 鐑樼剻杩涚綉椤垫柟妗堬紙鎴块棿绗簩鏈燂級
+
+> 鐘舵€侊細鏂规鏂囨。锛堝彲瀹炴柦锛壜?璺緞宸查€?路 **鏈绉板凡瀹屾垚鐑樼剻**  
+> 瀵圭収鐩爣锛歚System_doc/door_Page/room-interior-v1.png`  
+> 鍏宠仈瀵规瘮椤碉細`System_doc/3D缇庢湳/鍏夊奖璐ㄩ噺璺嚎瀵规瘮.html`锛堣矾绾?B锛? 
+> 宸ヤ綔鏂囦欢锛歚System_doc/3D缇庢湳/绗簩鏈?room_phase2.blend`锛堜互浠撳簱瀹為檯鏂囦欢鍚嶄负鍑嗭級
+
+---
+
+## 1. 鐩爣涓庨潪鐩爣
+
+### 鐩爣
+
+- 鍦?*涓嶆崲寮曟搸**鐨勫墠鎻愪笅锛堜粛 Vite + React + R3F锛夛紝璁╂埧闂撮潤甯ф皵璐ㄩ潬杩戠洰鏍囧浘锛氭繁鏆楅儴灞傛銆佸瑙?澶╄姳闂存帴鍏夈€佸湴鏉夸笌瀹跺叿鍙楀厜鍏崇郴銆?
+- 淇濇寔鐜版湁璧勪骇瑙勫垯锛?*鐦?GLB锛堝嚑浣曪紝涓嶅甫璐村浘锛? JPG 璐村浘**锛涘叓闂ㄥ叡鐢ㄤ竴瀹ゅ唴澹筹紝鐑樹竴娆″叏绔欏鐢ㄣ€?
+- 鍏ュ満浜や簰淇濈暀锛氬紑闂ㄧ害 2锝?s銆佹殩鐏棯绾?10s銆佷箣鍚庣ǔ瀹氭€侊紱鍙扮伅鎷夌嚎鍙偣銆?
+
+### 闈炵洰鏍囷紙鏈柟妗堜笉鍋氾級
+
+- 鐢昏姱 / 榛戞澘鍐呭缂栬緫鍣ㄣ€佸瓨妗ｃ€佺墿鐞嗘ā鎷熴€?
+- 寮曞叆 Houdini 杩涘疄鏃讹紝鎴?Unity / Unreal 杩涙湰绔欏疄鏃堕摼璺€?
+- 璧板粖椤电儤鐒欙紙鍙棩鍚庡鐢ㄥ悓涓€娴佺▼锛屾湰鏈熷彧鎴块棿锛夈€?
+- 鎶婇棬鐗?`label` 鐑よ繘璐村浘锛堥棬鐗屼粛绋嬪簭鍖?/ 鐙珛灞傦級銆?
+- 瀹ｇО銆屽凡瀵归綈鐩爣鍥俱€嶁€斺€斾互绗?7 鑺傞獙鏀舵竻鍗曢€愰」杩囷紝涓嶉鎵撳嬀銆?
+
+---
+
+## 2. 涓轰綍閫夌儤鐒欒€岄潪绾疄鏃?
+
+| 缂哄彛锛堝鐓?PNG锛?| 绾疄鏃?MeshStandard + 鍑犵洀鐏?| Cycles 鐑樼剻 lightmap / AO |
+|------------------|------------------------------|----------------------------|
+| 闂存帴鍏夈€佸瑙掓紡鍏?| 寮憋紝闈犲姞鐏‖鎾?| 寮猴紝涓€娆＄儰杩涜创鍥?|
+| 鏆楅儴鐢靛奖鎰?| 闅?| 鎺ヨ繎绂荤嚎缁撴灉 |
+| 鍦版澘闀滈潰鍙嶅皠 | IBL 鏇村ソ | 鐑樼剻琛ユ极鍙嶅皠鍙楀厜锛涢暅闈㈠彲鍐嶅彔杞?IBL |
+| 涓庣幇鏍堝吋瀹?| 濂?| 濂斤紙鍙姞 UV2 + 璐村浘妲斤級 |
+| 闂伅 / 鎷夌嚎鍔ㄦ€?| 澶╃劧 | 闇€绾﹀畾锛氱ǔ瀹氭€佺儤锛屽姩鎬佸彧璋?emissive / 寮哄害 |
+
+缁撹锛氱洰鏍囧樊涓昏鍦?*闂存帴鍏?+ 澶ч潰鍙楀厜**锛屼笉鏄啀鎶犱竴鐐?roughness銆傜儤鐒欐槸缃戦〉閲屾€т环姣旀渶楂樼殑闂悎璺緞锛汚 璺嚎锛圛BL 绛夛級鍙綔涓哄厜娉藉姞鍒嗛」鍙犲姞锛屼笉鏇夸唬 B銆?
+
+---
+
+## 3. 璧勪骇涓?UV
+
+### UV 閫氶亾
+
+| 閫氶亾 | 鐢ㄩ€?| 娉ㄦ剰 |
+|------|------|------|
+| **UV1**锛堢幇鏈夛級 | albedo / roughness / normal锛堝強閲戝睘搴﹁嫢鏈夛級 | 淇濇寔鐜板睍寮€锛屼笉鍥犵儤鐒欓噸鎺掔牬鍧忓凡鏈?JPG |
+| **UV2**锛堟柊澧烇級 | lightmap / AO 涓撶敤 | 灏介噺鏃犻噸鍙犮€佸矝闂磋窛澶?margin锛涘彲涓?UV1 瀹屽叏涓嶅悓 |
+
+### 瀵煎嚭瑙勫垯锛堜笉鍙?+ 澧為噺锛?
+
+- **GLB**锛氫粛鐦﹀鍑衡€斺€斿嚑浣?+ UV1 + UV2锛?*涓嶅祵鍏?*棰滆壊/娉曠嚎/鍏夌収璐村浘銆?
+- **JPG**锛?
+  - 鏃㈡湁锛歚textures/door/` 涓?albedo 绛夛紙鍛藉悕璺熺幇瑙勮寖锛夈€?
+  - 鏂板锛歚*_lightmap.jpg`銆乣*_ao.jpg`锛堣 搂4 鍛藉悕锛夈€?
+- 涓嶈鎶?lightmap 鐑よ繘鍩鸿壊璐村浘锛涘墠绔敤 `lightMap` / `aoMap` 妲戒綅鍙犲姞锛屼究浜庡崟鐙皟 `lightMapIntensity`銆?
+
+### 寤鸿鎸夌墿浣撴媶璐村浘锛堜究浜庡垎鎵癸級
+
+- 澶ч潰锛歚room_shell`锛堝 + 鍦?+ 澶╄姳锛屾垨鍦?澧欏垎涓ゅ紶锛?
+- 瀹跺叿锛歚table`銆乣stool`锛堜笁鍑冲彲鍏辩敤涓€寮犺嫢 UV2 鎵撳寘锛?
+- 鐏叿 / 鐢绘锛歚lamp`銆乣frame`锛堝皬浠跺垎杈ㄧ巼鍙綆锛?
+
+鍏蜂綋鎷嗗垎浠?`room_phase2.blend` 鐗╀綋鍚嶄负鍑嗭紝Bake0 鍏堝彧鍋?shell銆?
+
+---
+
+## 4. Blender 姝ラ锛圕ycles Bake锛?
+
+### 4.1 鍦烘櫙鐏細瀵归綈銆屽叆鍦哄悗绋冲畾鎬併€?
+
+- 鐑樼剻鐏厜搴旀ā鎷?**闂伅缁撴潫涔嬪悗**锛堟枃妗ｏ細鏆栫伅闂害 10s 鍚庣殑绋冲畾鐓ф槑锛夛紝涓嶈鐑樸€岄棯鐨勫嘲鍊笺€嶃€?
+- 鍘熷垯锛?
+  - 鐢荤伅 / 澶╄姳鐏細绋冲畾浜害涓庤壊娓╋紙鏆栭粍锛夛紝涓庣洰鏍囧浘涓€鑷寸殑涓诲厜鏂瑰悜銆?
+  - 閬垮厤杩囧濉厖鐏妸鏆楅儴鎶锛涗繚鐣欐繁鏆楋紝闈犲脊灏勮ˉ灞傛銆?
+  - 鍙扮伅锛氳嫢绋冲畾鎬佹槸鍏虫垨寮卞紑锛屾寜浜у搧璁惧畾锛涙媺绾夸氦浜掔敤瀹炴椂鐏紝涓嶉潬鐑樼剻琛ㄧ幇寮€鍏冲樊銆?
+- 鐑樼剻鐢ㄧ伅鍙笌娓告垙鐢ㄧ伅鍒嗙锛氫竴濂椼€孊ake Lights銆嶉泦鍚堬紝瀵煎嚭鍒扮綉椤垫椂涓嶅繀甯﹁繘 GLB銆?
+
+### 4.2 鐑樼剻绫诲瀷寤鸿
+
+| 绫诲瀷 | 鐢ㄩ€?| 寤鸿 |
+|------|------|------|
+| **Diffuse**锛圖irect + Indirect锛孋olor 瑙嗛渶姹傦級 | 婕弽灏勫厜鐓ц繘 lightmap | 涓昏矾寰勶紱閲戝睘楂樺厜涓嶄緷璧栨鍥?|
+| **AO** | 缂濋殭銆佹帴瑙︽殫 | 鍗曠嫭 `*_ao.jpg`锛屽墠绔?`aoMap` |
+| Combined | 鍚暅闈㈢瓑锛屾槗涓庡疄鏃剁伅鎵撴灦 | 璇曠偣鍙瘯锛屾寮忎紭鍏?Diffuse+AO |
+
+璇曠偣锛圔ake0锛夛細鍏?Diffuse + AO銆傝嫢 Combined 鏇寸渷浜嬩笖鍓嶇鍏虫帀閲嶅瀹炴椂鐏悗涓嶇垎浜紝鍙啀璇勪及銆?
+
+### 4.3 鎶€鏈弬鏁帮紙璧风偣锛屽彲璋冿級
+
+- **Engine**锛欳ycles  
+- **Margin**锛?锝? px锛堝垎杈ㄧ巼瓒婇珮鍙暐澧烇紱闃叉帴缂濋粦绾匡級  
+- **鍒嗚鲸鐜?*锛?
+  - 鎴块棿澶ч潰锛堝湴/澧?澶╄姳锛夛細**2048**锛?K锛夛紱鑻ュ寘浣撶揣鍙?1K 璇曠偣鍐嶅崌
+  - 妗岀瓑涓欢锛?*1024**
+  - 鍑?/ 灏忔 / 鐏細**512锝?024**
+- **鑹插僵**锛歭ightmap 鐢ㄧ嚎鎬у伐浣滄祦鎰忚瘑锛涘鍑?JPG 鏃舵敞鎰忔槸銆屽凡鍚厜銆嶇殑鍥撅紝鍓嶇 tonemap 涓嶈浜屾鏇濄€?
+- **娓呴櫎**锛氭瘡涓墿浣撶儤鐒欏墠纭 Image 鑺傜偣閫変腑鐩爣鍥撅紱UV2 婵€娲汇€?
+
+### 4.4 杈撳嚭鍛藉悕涓庤惤鐩?
+
+鐩綍锛堜笌鐜扮珯涓€鑷达級锛?
+
+```text
+Code/public/textures/door/
+  <name>_lightmap.jpg
+  <name>_ao.jpg
+```
+
+绀轰緥锛?
+
+```text
+room_shell_lightmap.jpg
+room_shell_ao.jpg
+table_lightmap.jpg
+table_ao.jpg
+stool_lightmap.jpg
+stool_ao.jpg
+lamp_lightmap.jpg
+frame_lightmap.jpg
+```
+
+GLB锛堢槮锛屽惈 UV2锛変粛钀界幇鏈?models 绾﹀畾鐩綍锛堝 `Code/public/models/door/` 鎴栨枃妗ｅ凡鍐欒矾寰勶級锛?*鐗堟湰鍙锋垨鏂囦欢鍚嶅彉鏇存椂鍚屾鏀瑰墠绔紩鐢?*銆?
+
+### 4.5 鎿嶄綔娓呭崟锛圔lender 鍐咃級
+
+1. 鎵撳紑 `room_phase2.blend`锛屽缓銆孊ake Lights銆嶅榻愮ǔ瀹氭€併€? 
+2. 涓哄ぇ闈㈢墿浣撳缓 UV2锛孲mart Project / Lightmap Pack锛屾鏌ラ噸鍙犮€? 
+3. 鏂板缓 Image锛?K 绛夛級锛屾潗璐ㄩ噷鐢?Attribute/UV Map 鎸囧埌 UV2锛孖mage Texture 閫変腑璇ュ浘銆? 
+4. Cycles 鈫?Bake 鈫?Diffuse锛堟垨閫?AO 鍐嶇儤涓€寮狅級銆? 
+5. 淇濆瓨 JPG 鍒?`textures/door/`锛涚槮瀵煎嚭 GLB锛堝惈 UV2锛夈€? 
+6. 缃戦〉鎸備笂鍚庣洰瑙嗘帴缂濄€佹洕鍏夛紝鍐嶅洖璋?margin / 寮哄害銆?
+
+---
+
+## 5. 鍓嶇鎺ュ叆锛圧3F / Three.js锛?
+
+### 5.1 鏉愯川妲?
+
+瀵规埧闂?`MeshStandardMaterial`锛堟垨绛変环锛夛細
+
+- `map` / `roughnessMap` / `normalMap`锛氫粛璧?UV1锛堥粯璁?`uv`锛夈€?
+- `lightMap`锛氬姞杞?`*_lightmap.jpg`锛?*蹇呴』**浣跨敤 UV2锛坄geometry.attributes.uv2`锛涘姞杞?GLB 鍚庣‘璁ょ浜屽 UV 瀛樺湪锛屽繀瑕佹椂 `geometry.setAttribute('uv2', 鈥?`锛夈€?
+- `aoMap`锛歚*_ao.jpg`锛屽悓鏍?UV2锛圱hree 涓?aoMap 涔熻 uv2锛夈€?
+- `lightMapIntensity`锛氫粠 ~1.0 璧疯皟锛屽鐓х洰鏍囧浘锛岄伩鍏嶄笌娈嬬暀瀹炴椂鐏彔鍔犵垎浜€?
+- `toneMapping`锛氫繚鎸?/ 鍚敤 ACESFilmic锛涙洕鍏変笌 lightmap 涓€璧锋敹锛屼笉瑕佸彧鎷夌伅銆?
+
+### 5.2 涓?FlickerLights / 鍏ュ満鍔ㄧ敾鐨勫叧绯伙紙鎺ㄨ崘绾﹀畾锛?
+
+**鎺ㄨ崘锛氱儤鐒?= 绋冲畾鎬侊紱闂伅鍙皟 emissive / 瀹炴椂寮哄害銆?*
+
+| 闃舵 | 鐑樼剻 lightMap | 瀹炴椂鐏?|
+|------|---------------|--------|
+| 鍏ュ満寮€闂ㄤ腑 | 宸插姞杞斤紝鍙亸浣庡己搴︽垨姝ｅ父 | 鐢荤伅绛夊彲鏆楁垨鏈棯 |
+| 闂伅 ~10s | **涓嶆敼 lightMap 鍐呭** | 浠呮彁楂?emissive 鎴栫嫭绔?Point/Spot 寮哄害鍋氶棯鐑?|
+| 绋冲畾鎬?鈮?0s 鍚?| lightMap 涓诲闂存帴鍏変笌澶ч潰 | 瀹炴椂鐏檷鍒般€岀偣缂€銆嶆垨涓?Bake 瀵归綈鐨勫父浜紝閬垮厤鍙岃 |
+
+澶囬€夛紙鏇村鏉傦級锛氶棯鐏湡 `lightMapIntensity` 浠庝綆娣峰埌楂樷€斺€斾竴鑸笉蹇呰锛屼紭鍏?emissive 鏂规銆?
+
+鍙扮伅鎷夌嚎锛氱户缁敤瀹炴椂鐏紑鍏筹紱鐑樼剻鍋囧畾鎷夌嚎榛樿鎬侊紙寮€鎴栧叧鍐欒繘鏂规澶囧繕锛屽墠鍚庣涓€鑷达級銆?
+
+### 5.3 鍙€夊彔鍔狅紙涓嶆浛浠ｇ儤鐒欙級
+
+- 寰堝急鐨勭幆澧?IBL锛堝亸鏆楁殩 HDR锛夎ˉ鍦版澘/閲戞鍙嶅皠 鈥斺€?瀵瑰簲瀵规瘮椤佃矾绾?A 鐨勫姞鍒嗛」銆?
+- 杞?bloom 鍙墦鍦?emissive 鐏叿涓婏紝閬垮厤鏁村睆鍙戦浘銆?
+
+---
+
+## 6. 涓庣幇鐮佺洰褰曟槧灏?
+
+| 鐢ㄩ€?| 璺緞 |
+|------|------|
+| 鎴块棿椤甸€昏緫 | `Code/Module/door/`锛堣矾鐢?`/room/:doorId`銆佸叆鍦恒€丗lickerLights銆佸鍏锋寕杞斤級 |
+| 璐村浘 | `Code/public/textures/door/` |
+| 妯″瀷 | `Code/public/models/` 涓嬮棬椤垫棦鏈?GLB 绾﹀畾锛堜互鐜板紩鐢ㄤ负鍑嗭級 |
+| Blender 婧?| `System_doc/3D缇庢湳/绗簩鏈?room_phase2.blend` |
+| 鐩爣闈欏抚 | `System_doc/door_Page/room-interior-v1.png` |
+| 鍏ュ満鏃跺簭 | `System_doc/door_Page/鍏ュ満浜や簰鏃跺簭.md` |
+| 宸ュ叿杈圭晫 | `System_doc/3D缇庢湳/宸ュ叿杈圭晫涓庡埗浣滆鍒?md` |
+| 鏈柟妗?| `System_doc/3D缇庢湳/绗簩鏈?Blender鐑樼剻杩涚綉椤垫柟妗?md` |
+| 涓夌嚎瀵规瘮 | `System_doc/3D缇庢湳/鍏夊奖璐ㄩ噺璺嚎瀵规瘮.html` |
+
+鏀?GLB / 璐村浘鍚嶆椂锛氬彧鏀?door 妯″潡寮曠敤锛岃蛋寤婅祫浜т笉鍔ㄣ€?
+
+---
+
+## 7. 楠屾敹瀵圭収锛坮oom-interior-v1.png锛?
+
+閫愰」鐩锛?*閫氳繃鍐嶅嬀**锛堟湰鏂囦笉棰勬墦鍕撅級锛?
+
+- [ ] 鏁翠綋鏄庢殫锛氭殫閮ㄨ冻澶熸繁锛屼笉鏄伆闆句竴鐗? 
+- [ ] 澧欒 / 韪㈣剼 / 瀹跺叿鎺ヨЕ澶勬湁 AO 鎴栭棿鎺ラ槾褰憋紝鏃犳榛戞帴缂濓紙margin 瓒冲锛? 
+- [ ] 鍦版澘鏈夊彈鍏夎繃娓★紙绐?鐏柟鍚戝悎鐞嗭級锛屼笉鍙潬涓€寮犲钩 albedo  
+- [ ] 鐢荤伅 / 澶╄姳鐏尯鍩熸湁灞€閮ㄦ彁浜紝浣嗙ǔ瀹氭€佷笉闂? 
+- [ ] 鍏ュ満闂伅浠嶅彲璇汇€佺害 10s 鍚庡洖鍒颁笌鐑樼剻涓€鑷寸殑绋冲畾鎰? 
+- [ ] 鍙扮伅鎷夌嚎寮€鍏冲彧褰卞搷鍙扮伅灞€閮紝涓嶆妸鍏ㄥ lightMap 鎵撶┛  
+- [ ] UV2 鏃犱弗閲嶆媺浼?閲嶅彔瀵艰嚧鐨勫厜鏂戦噸澶? 
+- [ ] 鍏棬杩涘悓涓€鎴块棿瑙傛劅涓€鑷达紙鍏卞３锛? 
+- [ ] 鍖呬綋锛氭柊澧?JPG 鍙帴鍙楋紙澶ч潰浼樺厛 2K锛屽皬浠跺凡闄嶏級  
+- [ ] 绉诲姩绔?闆嗘垚鏄惧崱锛氬抚鐜囦笌鏀瑰墠鍚岄噺绾э紙鏃犻澶栧鐩忛珮鎴愭湰褰憋級
+
+---
+
+## 8. 椋庨櫓
+
+| 椋庨櫓 | 琛ㄧ幇 | 缂撹В |
+|------|------|------|
+| UV2 閲嶅彔 | 鍏夋枒閲嶅銆佸鐏嵃鍒板埆澶?| Lightmap Pack锛涚儤鐒欏墠妫€鏌ワ紱澶т欢鍗曠嫭鍥?|
+| 鐏厜鍙岃 | 浜垎鐐搞€佸彂鐧?| 绋冲畾鎬佸噺寮卞疄鏃剁伅锛涢棯鐏彧鐢?emissive锛涜皟 `lightMapIntensity` |
+| 闂伅涓庣儤鐒欏啿绐?| 闂椂銆屽亣銆嶆垨绋冲畾鎬佹帴涓嶄綇 | 鐑樼ǔ瀹氭€侊紱闂笉鏀?lightMap |
+| 鍖呬綋鍙樺ぇ | 鍔犺浇鍙樻參 | 澶ч潰 2K 涓婇檺锛涘皬浠?512锛汮PG 璐ㄩ噺 0.8锝?.9锛涜兘鍚堝苟鐨?UV 宀涘悎骞?|
+| GLB 鏃?uv2 | lightMap 閿欒创鍒?UV1 | 瀵煎嚭妫€鏌ワ紱鍔犺浇鍚庢柇瑷€ `uv2` |
+| 涓庢硶绾?绮楃硻搴︽墦鏋?| 杩囪剰鎴栬繃濉?| lightmap 鍋忛棿鎺ュ厜锛涢珮鍏夐潬 roughness + 鍙€夊急 IBL |
+
+---
+
+## 9. 寤鸿瀹炴柦鎵规
+
+### Bake0 鈥?鍦伴潰 + 澧欙紙璇曠偣锛?
+
+- 鍙粰 shell 澶ч潰 UV2 + Diffuse/AO銆? 
+- 鍓嶇浠?shell 鎺?`lightMap`/`aoMap`锛屽鍏蜂粛鏃у厜鐓с€? 
+- 瀵圭収 PNG 鐪嬫殫閮ㄤ笌鍦版澘鍙楀厜鏄惁銆屾柟鍚戝浜嗐€嶃€? 
+- **鍑哄彛**锛氭祦绋嬭窇閫氾紙Blender鈫扟PG鈫扲3F锛夛紝寮哄害鏈夊垵鍊笺€? 
+- **2026-10-14 宸茶惤鍦帮紙鏈绉板榻愮洰鏍囧浘锛?*锛歚room_shell.glb` + `room_floor_lightmap.jpg` / `room_floor_ao.jpg` / `room_wall_lightmap.jpg` / `room_wall_ao.jpg`锛涜剼鏈?`_bake0_room_shell.py`銆乣_bake0_rebake.py`銆傜 7 鑺傛竻鍗曚粛閫愰」鐩锛屼笉棰勬墦鍕俱€?
+
+### Bake1 鈥?瀹跺叿
+
+- 妗屻€佷笁鍑炽€佺敾妗嗐€佺伅搴х瓑 UV2 + 鐑樼剻銆? 
+- 缁熶竴绋冲畾鎬佺伅鍏夐泦鍚堬紝閬垮厤姣忎欢鏇濆厜涓嶄竴鑷淬€? 
+- **鍑哄彛**锛氬叏瀹ゅぇ闈?瀹跺叿鍧囨湁鐑樼剻锛屾帴缂濆彲鎺ュ彈銆? 
+- **2026-10-14 宸茶惤鍦帮紙鏈绉板榻愮洰鏍囧浘锛?*锛氳剼鏈?`_bake1_furniture.py`锛汮PG + 鐦?GLB锛堝惈 UV2锛夎涓嬨€傚墠绔?`*Lit` 鏉愯川鎸?`lightMap`/`aoMap`銆傚疄鏃剁伅浠嶉殢鍏ュ満鎶埌宄板€硷紙浜у搧瑕佹眰锛夛紱瀹跺叿 LM 寮哄害涓瓑浠ラ伩鍏嶄笌瀹炴椂鐏畬鍏ㄥ弻璁°€傜 7 鑺傛竻鍗曚粛閫愰」鐩銆? 
+- **浜у嚭**锛?
+  1. `table` / `stool` / `bookcase`锛?024 鎴?512 LM+AO銆?
+  2. `picture_frame` / `picture_lamp` / `table_lamp`锛?12 LM+AO銆?
+  3. `ceiling_coffers`锛?024 LM+AO銆?
+  4. 瀵瑰簲 `Code/public/models/*.glb` 鐦﹀鍑烘洿鏂般€?
+- **鐩爣涓変粛寰?*锛氬鐓?`room-interior-v1.png` 鐨勬殫閮ㄧ數褰辨劅銆佺伅鏂戝舰鐘躲€佸彲閫夊急 IBL / 璋冨弬锛圔ake2锛夛紱鍑犱綍姘旇川锛堟墖褰㈢僵銆佹鑴氥€佷功鑴婏級涓嶉樆濉?Bake1銆?
+
+### Bake2 鈥?璋冨弬楠屾敹
+
+- 瀵圭 7 鑺傛竻鍗曢€愰」锛涜皟 margin銆佸垎杈ㄧ巼銆乣lightMapIntensity`銆佸疄鏃剁伅娈嬬暀銆? 
+- 鍙€夛細鍙犲急 IBL / 杞?bloom銆? 
+- 姘旇川寰皟锛堢伅缃╂墖褰€佹鑴氬渾娑︼級浠嶅湪 mesh 渚э紝涓庣儤鐒欏苟琛屼絾涓嶉樆濉?Bake0銆? 
+- **鍑哄彛**锛氭竻鍗曢€氳繃椤瑰啓鍏ラ棬椤垫枃妗ｏ紱鏈€氳繃椤瑰垪鍓╀綑銆?
+
+---
+
+## 闄勫綍锛氫竴鍙ヨ瘽鍐崇瓥
+
+**鎴块棿楂樿川閲忓厜褰?= Cycles 鎸夌ǔ瀹氭€佺儤 lightmap/AO锛圲V2锛? 缃戦〉 MeshStandard 鍙犲姞锛涘叆鍦洪棯鐏笌鍙扮伅淇濇寔瀹炴椂涓旈伩鍏嶄笌 lightMap 鍙岃銆?* 涓嶆崲 Unity锛涗笉鎶婃墜鍔ㄨ繘搴︽墦鎴愬凡瀹屾垚銆?
+
+
+===== _mark_bake1_xlsx.py =====
+import openpyxl
+
+path = r"d:\trae_git\Person_Website\System_doc\3D缇庢湳\绗簩鏈焅鎴块棿鐑樼剻涓庡悗缁紑鍙戣鍒?xlsx"
+wb = openpyxl.load_workbook(path)
+ws = wb[wb.sheetnames[2]]
+print("sheet", repr(ws.title))
+ws.cell(2, 2).value = "杩涜涓紙涓婚」宸茶惤鍦帮級"
+done = {
+    "B1-01",
+    "B1-02",
+    "B1-03",
+    "B1-04",
+    "B1-05",
+    "B1-06",
+    "B1-07",
+    "B1-08",
+    "B1-09",
+    "B1-10",
+}
+for row in range(9, 22):
+    tid = ws.cell(row, 1).value
+    if tid in done:
+        ws.cell(row, 6).value = "宸插畬鎴?
+        print("done", tid)
+    elif tid == "B1-11":
+        print("leave", tid, ws.cell(row, 6).value)
+wb.save(path)
+print("saved")
+
+
+===== _mark_bake2_xlsx.py =====
+"""Mark Goal3 rows in 鎴块棿鐑樼剻涓庡悗缁紑鍙戣鍒?xlsx. Close Excel first."""
+import openpyxl
+
+path = r"d:\trae_git\Person_Website\System_doc\3D缇庢湳\绗簩鏈焅鎴块棿鐑樼剻涓庡悗缁紑鍙戣鍒?xlsx"
+wb = openpyxl.load_workbook(path)
+ws = wb[wb.sheetnames[3]]
+print("sheet", repr(ws.title))
+
+ws.cell(2, 2).value = "杩涜涓紙涓婚」宸茶皟锛?
+
+# Col layout: A=ID, E=鐘舵€?(1-indexed: 5)
+done = {
+    "G3-01": "宸插畬鎴?,
+    "G3-02": "宸插畬鎴?,
+    "G3-03": "宸插畬鎴?,  # floor local rebake + polish; residual grain noted in Bake2 md
+    "G3-04": "宸插畬鎴?,
+    "G3-05": "鏈紑濮?,  # gold-frame carving not done; no fake check
+    "G3-06": "宸插畬鎴?,
+}
+skip_ibl = {
+    "G3-IBL-01": "璺宠繃",
+    "G3-IBL-02": "璺宠繃",
+}
+
+for row in range(9, 22):
+    tid = ws.cell(row, 1).value
+    if tid in done:
+        ws.cell(row, 5).value = done[tid]
+        print("set", tid, done[tid])
+    elif tid in skip_ibl:
+        ws.cell(row, 5).value = skip_ibl[tid]
+        print("set", tid, skip_ibl[tid])
+
+wb.save(path)
+print("saved")
+
+
+===== _bake2_floor_pools.py (first 80 + last 40 lines) =====
+# Bake2 / G3-03: local rebake of floor lightmap (+ AO) only.
+# Stronger ceiling spots 鈫?cleaner elliptical soft pools; higher samples + denoise.
+# Does NOT rebake walls or furniture. Run inside open room_phase2.blend
+# or: blender room_phase2.blend --background --python this_script.py
+
+import array
+import os
+
+import bpy
+from mathutils import Vector
+
+ROOT = r"d:\trae_git\Person_Website"
+TEX = os.path.join(ROOT, "Code", "public", "textures", "door")
+ROOM_H = 3.18
+RES = 2048
+
+
+def activate_uv2(objs):
+    for obj in objs:
+        layer = obj.data.uv_layers.get("UV2")
+        if layer is None:
+            raise RuntimeError(obj.name + " has no UV2")
+        layer.active = True
+        layer.active_render = True
+
+
+def ensure_image(name, res=RES):
+    old = bpy.data.images.get(name)
+    if old and (old.size[0] != res or old.size[1] != res):
+        bpy.data.images.remove(old)
+        old = None
+    if old is None:
+        img = bpy.data.images.new(name, res, res, alpha=False, float_buffer=True)
+        img.colorspace_settings.name = "sRGB"
+        return img
+    return old
+
+
+def white_mat(image):
+    mat = bpy.data.materials.get("Bake0White") or bpy.data.materials.new("Bake0White")
+    mat.use_nodes = True
+    nt = mat.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    tex = nt.nodes.new("ShaderNodeTexImage")
+    tex.image = image
+    tex.select = True
+    nt.nodes.active = tex
+    bsdf.inputs["Base Color"].default_value = (0.82, 0.78, 0.72, 1)
+    bsdf.inputs["Roughness"].default_value = 0.85
+    bsdf.inputs["Metallic"].default_value = 0.0
+    nt.links.new(bsdf.outputs["BSDF"], out.inputs["Surface"])
+    return mat
+
+
+def hide_preview_lights():
+    for name in ("FurnitureKey", "FurnitureFill"):
+        obj = bpy.data.objects.get(name)
+        if obj:
+            obj.hide_render = True
+
+
+def set_or_make_spot(name, bl_loc, energy, size, spot_size, spot_blend, col):
+    """bl_loc is Blender XYZ (Y forward inverted from three Z). Aim straight down."""
+    obj = bpy.data.objects.get(name)
+    if obj is None:
+        data = bpy.data.lights.new(name, type="SPOT")
+        obj = bpy.data.objects.new(name, data)
+        col.objects.link(obj)
+    elif obj.type != "LIGHT":
+        raise RuntimeError(name + " exists but is not a light")
+    else:
+        if obj.data.type != "SPOT":
+            # Recreate as spot
+            bpy.data.objects.remove(obj, do_unlink=True)
+            data = bpy.data.lights.new(name, type="SPOT")
+            obj = bpy.data.objects.new(name, data)
+            col.objects.link(obj)
+    light = obj.data
+...
+
+
+def main():
+    os.makedirs(TEX, exist_ok=True)
+    scene = bpy.context.scene
+    if scene.name != "RoomFurnitureBuild":
+        raise RuntimeError("expected RoomFurnitureBuild, got " + scene.name)
+
+    floor = [bpy.data.objects["BakeFloor"]]
+    activate_uv2(floor)
+
+    # Ensure casters / bounce visible for contact shadows
+    for col_name in ("Bake0_Casters", "Bake0_Shell"):
+        col = bpy.data.collections.get(col_name)
+        if not col:
+            continue
+        for obj in col.objects:
+            obj.hide_render = False
+
+    hide_preview_lights()
+    tune_lights_for_pools()
+
+    img_l = ensure_image("room_floor_lightmap", RES)
+    img_a = ensure_image("room_floor_ao", RES)
+
+    print("=== bake floor DIFFUSE (pools) ===")
+    bake_floor(floor, img_l, "DIFFUSE")
+    contrast_pools(img_l)
+    save_jpg(img_l, os.path.join(TEX, "room_floor_lightmap.jpg"), quality=86)
+
+    print("=== bake floor AO ===")
+    bake_floor(floor, img_a, "AO")
+    save_jpg(img_a, os.path.join(TEX, "room_floor_ao.jpg"), quality=84)
+
+    bpy.ops.wm.save_mainfile()
+    print("Bake2 floor pools done")
+
+
+if __name__ == "__main__":
+    main()
+
+===== _polish_floor_lightmap.py (first 80 + last 40 lines) =====
+"""Post-polish room_floor_lightmap.jpg: denoise + two soft elliptical pools.
+UV2 floor: u~(x), v~(HALF_D - z). Ceiling spots at three.js (0.05,0.15) & (0.1,1.85).
+"""
+import math
+from pathlib import Path
+
+from PIL import Image, ImageFilter, ImageEnhance
+
+TEX = Path(r"d:\trae_git\Person_Website\Code\public\textures\door")
+SRC = TEX / "room_floor_lightmap.jpg"
+OUT = SRC
+
+ROOM_W, ROOM_D = 6.6, 8.0
+HALF_W, HALF_D = ROOM_W / 2, ROOM_D / 2
+U0, V0, U1, V1 = 0.02, 0.02, 0.98, 0.98
+
+
+def world_to_uv(x, z):
+    u = U0 + (U1 - U0) * (x + HALF_W) / ROOM_W
+    v = V0 + (V1 - V0) * (HALF_D - z) / ROOM_D
+    return u, v
+
+
+def main():
+    img = Image.open(SRC).convert("RGB")
+    w, h = img.size
+
+    # Denoise: median then gaussian (keeps soft edges better than sharpen)
+    clean = img.filter(ImageFilter.MedianFilter(size=3))
+    clean = clean.filter(ImageFilter.GaussianBlur(radius=1.6))
+    clean = ImageEnhance.Color(clean).enhance(1.05)
+
+    # Soft elliptical pool overlays (additive warm glow)
+    pools = [
+        (*world_to_uv(0.05, 0.15), 0.11, 0.15, 0.55),  # u,v, rx, ry, strength
+        (*world_to_uv(0.10, 1.85), 0.10, 0.14, 0.48),
+    ]
+    base = clean.load()
+    out = clean.copy()
+    px = out.load()
+
+    for u, v, rx, ry, strength in pools:
+        cx, cy = u * (w - 1), (1.0 - v) * (h - 1)  # image y flips V
+        rx_px, ry_px = rx * w, ry * h
+        x0 = max(0, int(cx - rx_px * 2.2))
+        x1 = min(w, int(cx + rx_px * 2.2) + 1)
+        y0 = max(0, int(cy - ry_px * 2.2))
+        y1 = min(h, int(cy + ry_px * 2.2) + 1)
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                nx = (x - cx) / max(1e-6, rx_px)
+                ny = (y - cy) / max(1e-6, ry_px)
+                d2 = nx * nx + ny * ny
+                if d2 > 4.5:
+                    continue
+                fall = math.exp(-d2 * 0.85)
+                r, g, b = px[x, y]
+                add = strength * fall * 255.0
+                px[x, y] = (
+                    min(255, int(r + add * 1.0)),
+                    min(255, int(g + add * 0.78)),
+                    min(255, int(b + add * 0.42)),
+                )
+
+    # Mild contrast: crush muddy mid-gray, keep pool highs
+    out = ImageEnhance.Contrast(out).enhance(1.18)
+    out = ImageEnhance.Brightness(out).enhance(0.96)
+    # Final tiny blur so pool edges stay soft (not crispy)
+    out = out.filter(ImageFilter.GaussianBlur(radius=0.8))
+
+    out.save(OUT, quality=88, optimize=True)
+    print("polished", OUT, OUT.stat().st_size)
+    print("pools uv", [world_to_uv(0.05, 0.15), world_to_uv(0.10, 1.85)])
+
+
+if __name__ == "__main__":
+    main()
+...
+    base = clean.load()
+    out = clean.copy()
+    px = out.load()
+
+    for u, v, rx, ry, strength in pools:
+        cx, cy = u * (w - 1), (1.0 - v) * (h - 1)  # image y flips V
+        rx_px, ry_px = rx * w, ry * h
+        x0 = max(0, int(cx - rx_px * 2.2))
+        x1 = min(w, int(cx + rx_px * 2.2) + 1)
+        y0 = max(0, int(cy - ry_px * 2.2))
+        y1 = min(h, int(cy + ry_px * 2.2) + 1)
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                nx = (x - cx) / max(1e-6, rx_px)
+                ny = (y - cy) / max(1e-6, ry_px)
+                d2 = nx * nx + ny * ny
+                if d2 > 4.5:
+                    continue
+                fall = math.exp(-d2 * 0.85)
+                r, g, b = px[x, y]
+                add = strength * fall * 255.0
+                px[x, y] = (
+                    min(255, int(r + add * 1.0)),
+                    min(255, int(g + add * 0.78)),
+                    min(255, int(b + add * 0.42)),
+                )
+
+    # Mild contrast: crush muddy mid-gray, keep pool highs
+    out = ImageEnhance.Contrast(out).enhance(1.18)
+    out = ImageEnhance.Brightness(out).enhance(0.96)
+    # Final tiny blur so pool edges stay soft (not crispy)
+    out = out.filter(ImageFilter.GaussianBlur(radius=0.8))
+
+    out.save(OUT, quality=88, optimize=True)
+    print("polished", OUT, OUT.stat().st_size)
+    print("pools uv", [world_to_uv(0.05, 0.15), world_to_uv(0.10, 1.85)])
+
+
+if __name__ == "__main__":
+    main()
